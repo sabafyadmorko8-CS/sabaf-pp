@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sabafyadmorko8-CS/static/css/main.e318d01a.css",
+    "main.js": "/sabafyadmorko8-CS/static/js/main.e06d1bfe.js",
+    "index.html": "/sabafyadmorko8-CS/index.html",
+    "main.e318d01a.css.map": "/sabafyadmorko8-CS/static/css/main.e318d01a.css.map",
+    "main.e06d1bfe.js.map": "/sabafyadmorko8-CS/static/js/main.e06d1bfe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e318d01a.css",
+    "static/js/main.e06d1bfe.js"
+  ]
+}
